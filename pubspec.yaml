@@ -1,0 +1,22 @@
+name: little_lines_print
+description: >-
+  Presents the native iOS print dialog (UIPrintInteractionController) for a
+  local file path. iOS only; use the printing package on other platforms.
+version: 0.1.0
+publish_to: none
+
+# Deliberately permissive. The only iOS API used (UIPrintInteractionController)
+# has existed since iOS 4.2, so there is no reason to require a modern SDK.
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: LittleLinesPrintPlugin
